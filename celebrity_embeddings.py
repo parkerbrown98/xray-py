@@ -37,7 +37,7 @@ celebrity_db = {}
 for name, img_paths in celebs.items():
     print(f"Processing {name} with {len(img_paths)} images")
     embeddings = []
-    for img_path in img_paths[:10]:  # limit for speed, or use all
+    for img_path in img_paths:
         img = cv2.imread(img_path)
         if img is None:
             continue

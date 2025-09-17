@@ -1,0 +1,7 @@
+-r requirements.txt
+nvidia-cublas-cu12==12.9.1.4
+nvidia-cudnn-cu12==9.13.0.50
+nvidia-pyindex==1.0.9
+onnxruntime-gpu==1.19.2
+torch==2.8.0+cu126
+torchvision==0.23.0+cu126
